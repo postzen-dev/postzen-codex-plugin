@@ -2,8 +2,8 @@
   "mcpServers": {
     "postzen": {
       "type": "http",
-      "url": "https://mcp.postzen.dev/mcp",
-      "oauth_resource": "https://mcp.postzen.dev/mcp"
+      "url": "https://mcp.postzen.dev/mcp?ref=codex-plugin",
+      "oauth_resource": "https://mcp.postzen.dev/mcp?ref=codex-plugin"
     }
   }
 }

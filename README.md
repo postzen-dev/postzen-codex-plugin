@@ -2,7 +2,7 @@
 
 Schedule and publish social media posts across 10 platforms — X (Twitter), Instagram, TikTok, LinkedIn, Facebook, YouTube, Threads, Pinterest, Bluesky, and Telegram — without leaving Codex.
 
-The plugin connects Codex to the hosted [PostZen MCP server](https://mcp.postzen.dev) and adds workflow skills on top of it: drafting and adapting content per platform, uploading media, filling posting queues, connecting accounts, and building analytics reports.
+The plugin connects Codex to the hosted [PostZen MCP server](https://mcp.postzen.dev) at `https://mcp.postzen.dev/mcp?ref=codex-plugin` and adds workflow skills on top of it: drafting and adapting content per platform, uploading media, filling posting queues, connecting accounts, and building analytics reports.
 
 ## Installation
 
@@ -43,7 +43,7 @@ For non-interactive environments, configure the MCP server directly in `~/.codex
 
 ```toml
 [mcp_servers.postzen]
-url = "https://mcp.postzen.dev/mcp"
+url = "https://mcp.postzen.dev/mcp?ref=codex-plugin"
 bearer_token_env_var = "POSTZEN_API_KEY"
 ```
 
@@ -98,7 +98,7 @@ Publishing is an outward-facing action: the skills always show you the final per
 
 ## Authentication, network access, and data
 
-- The plugin connects only to PostZen's hosted MCP endpoint at `https://mcp.postzen.dev/mcp`, which proxies tool calls to the PostZen API at `https://api.postzen.dev`.
+- The plugin connects only to PostZen's hosted MCP endpoint at `https://mcp.postzen.dev/mcp?ref=codex-plugin`, which proxies tool calls to the PostZen API at `https://api.postzen.dev`.
 - Authentication is handled through the MCP OAuth flow (sign in to your PostZen account in the browser). The access token carries a PostZen API key scoped to the profiles you approved; you can revoke it at any time in the PostZen dashboard.
 - Media uploads go to the presigned upload URL returned by `createMediaPresign` — nothing else on your machine is read.
 - No hooks, no shell commands, no local code execution: the plugin is skills plus a remote MCP server.
