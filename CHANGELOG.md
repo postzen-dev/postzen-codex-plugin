@@ -2,6 +2,11 @@
 
 All notable changes to this plugin will be documented here.
 
+## 1.2.9 — Bluesky removed from the Claude Code plugin
+
+- Claude Code: the plugin no longer lists Bluesky or starts Bluesky connections, to meet the Claude plugin directory's policy. The other nine platforms are unchanged.
+- Grok, Cursor and Codex: version bump only. Bluesky is unchanged there.
+
 ## 1.2.8 — skill wording
 
 - All hosts: the `queue` and `post` skills now describe tool parameters with "use", "set" and "include". The Claude plugin directory's automated check had read the earlier wording as a shell command. Behaviour is unchanged.
