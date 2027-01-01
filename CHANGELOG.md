@@ -2,6 +2,11 @@
 
 All notable changes to this plugin will be documented here.
 
+## 1.2.10 — no bundled image in the Claude Code plugin
+
+- Claude Code: removed the bundled icon file, so the plugin's files match the live directory version, which has no image. The Claude plugin directory does not accept an update that adds one.
+- Grok, Cursor and Codex: version bump only.
+
 ## 1.2.9 — Bluesky removed from the Claude Code plugin
 
 - Claude Code: the plugin no longer lists Bluesky or starts Bluesky connections, to meet the Claude plugin directory's policy. The other nine platforms are unchanged.
