@@ -2,6 +2,13 @@
 
 All notable changes to this plugin will be documented here.
 
+## 1.2.12 — README says what the PostZen tools can do
+
+- Claude Code: the README has a new section, "What the PostZen tools can do". It says in plain words what the PostZen server's tools can publish, send, delete and edit, how they change which accounts are connected, and what can add to your bill. The plugin description says the same in one sentence. The Claude plugin directory requires this before it accepts a version.
+- Claude Code: the README has a new "Data and privacy" section on what the plugin sends to PostZen.
+- Claude Code: the README's tool count is corrected to more than 100.
+- Grok, Cursor and Codex: version bump only.
+
 ## 1.2.11 — Claude Code plugin back on the original server URL
 
 - Claude Code: the `postzen` MCP server entry is `https://mcp.postzen.dev/mcp?ref=codex-plugin` again, exactly as in the live directory version. The Claude plugin directory accepts an update automatically only when that entry is unchanged.
