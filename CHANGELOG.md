@@ -2,6 +2,11 @@
 
 All notable changes to this plugin will be documented here.
 
+## 1.2.14 — new PostZen logo
+
+- Cursor and Codex: the plugin logo is the current PostZen mark, a white "P" on a blue square.
+- Claude Code and Grok: version bump only.
+
 ## 1.2.13 — Claude Code plugin text without commands or links
 
 - Claude Code: the README no longer has a command, a code block or links, and the `connect` skill names the PostZen dashboard without its address. The plugin also ships without this changelog. The Claude plugin directory accepts a text change automatically only when the plugin's files hold none of those.
