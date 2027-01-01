@@ -2,6 +2,11 @@
 
 All notable changes to this plugin will be documented here.
 
+## 1.2.13 — Claude Code plugin text without commands or links
+
+- Claude Code: the README no longer has a command, a code block or links, and the `connect` skill names the PostZen dashboard without its address. The plugin also ships without this changelog. The Claude plugin directory accepts a text change automatically only when the plugin's files hold none of those.
+- Grok, Cursor and Codex: version bump only.
+
 ## 1.2.12 — README says what the PostZen tools can do
 
 - Claude Code: the README has a new section, "What the PostZen tools can do". It says in plain words what the PostZen server's tools can publish, send, delete and edit, how they change which accounts are connected, and what can add to your bill. The plugin description says the same in one sentence. The Claude plugin directory requires this before it accepts a version.
